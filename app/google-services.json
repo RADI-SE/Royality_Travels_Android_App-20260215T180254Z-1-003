@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705691879853",
+    "project_id": "royalitytravelsapp",
+    "storage_bucket": "royalitytravelsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705691879853:android:33377dc426d0fbe1feb924",
+        "android_client_info": {
+          "package_name": "com.myapp.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGmU_pxn72DLoCzVHpT0DVZtnckXvrTwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
